@@ -6,7 +6,8 @@
   --surface-hover: #141C17;
   --rule: #1E2722;
   --paper: #F2F2EE;
-  --mute: #9BA49F;
+  --mute: #A6AFAA;
+  --soft: #BEC5C1;
   --forest: #0F5132;
   --forest-hover: #136640;
   --fern: #7DB596;
@@ -284,11 +285,11 @@ section[id] {
 
 .card-context {
   margin-top: 0.35rem;
-  color: var(--mute);
+  color: var(--soft);
   font-size: 0.9375rem;
 }
 
-.card > p:not(.card-context) {
+.card > p:not(.card-context):not(.card-link) {
   margin-top: 1.25rem;
   margin-bottom: 1.75rem;
   color: #D9DBD5;
@@ -297,6 +298,40 @@ section[id] {
 
 .card .tags {
   margin-top: auto;
+}
+
+/* Links out to live work */
+.card-link {
+  margin-top: -0.5rem;
+  margin-bottom: 1.75rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.card-link a,
+.inline-link {
+  color: var(--paper);
+  text-decoration: underline;
+  text-decoration-color: var(--forest);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+  transition: text-decoration-color 0.2s ease;
+}
+.card-link a:hover,
+.inline-link:hover {
+  text-decoration-color: var(--fern);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* Tags */
@@ -365,7 +400,7 @@ section[id] {
 .project p {
   margin-top: 0.25rem;
   max-width: var(--measure);
-  color: var(--mute);
+  color: var(--soft);
   font-size: 1rem;
 }
 
@@ -402,7 +437,7 @@ section[id] {
 
 .role dd {
   margin-top: 0.25rem;
-  color: var(--mute);
+  color: var(--soft);
 }
 
 /* Off the clock */
